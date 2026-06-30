@@ -1,0 +1,6 @@
+# إنشاء المجلد والدخول إليه
+mkdir efood-app && cd efood-app
+
+# تثبيت المكتبات اللازمة:
+# express (للسيرفر) | sqlite3 (لقاعدة البيانات) | express-session (لحفظ تسجيل الدخول)
+npm install express sqlite3 express-session body-parser

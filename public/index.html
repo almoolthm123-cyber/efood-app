@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Food | الحسابات</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center justify-center p-4 space-y-8">
+
+    <div class="bg-white p-6 rounded-2xl shadow-md w-full max-w-sm border border-gray-200">
+        <h2 class="text-xl font-bold text-center text-red-500 mb-2">🆕 إنشاء حساب جديد</h2>
+        <p class="text-gray-400 text-xs text-center mb-4">إذا كنت مستخدماً جديداً (عميل أو بائع)</p>
+        
+        <form action="/register" method="POST" class="space-y-3">
+            <input type="text" name="username" placeholder="اختر اسم المستخدم" required class="w-full border border-gray-300 rounded-xl p-2 text-right text-sm">
+            <input type="password" name="password" placeholder="اختر كلمة المرور" required class="w-full border border-gray-300 rounded-xl p-2 text-right text-sm">
+            
+            <select name="role" class="w-full border border-gray-300 rounded-xl p-2 bg-white text-sm">
+                <option value="customer">👨‍🍳 حساب عميل (شراء طعام)</option>
+                <option value="vendor">🏪 حساب بائع (صاحب مطعم)</option>
+            </select>
+            
+            <button type="submit" class="w-full bg-red-500 text-white font-bold py-2 rounded-xl text-sm hover:bg-red-600 transition">
+                إنشاء الحساب والوصول
+            </button>
+        </form>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-md w-full max-w-sm border border-gray-200">
+        <h2 class="text-xl font-bold text-center text-gray-700 mb-2">🔐 تسجيل الدخول</h2>
+        <p class="text-gray-400 text-xs text-center mb-4">لديك حساب بالفعل؟ أدخل بياناتك</p>
+        
+        <form action="/login" method="POST" class="space-y-3">
+            <input type="text" name="username" placeholder="اسم المستخدم" required class="w-full border border-gray-300 rounded-xl p-2 text-right text-sm">
+            <input type="password" name="password" placeholder="كلمة المرور" required class="w-full border border-gray-300 rounded-xl p-2 text-right text-sm">
+            
+            <button type="submit" class="w-full bg-gray-700 text-white font-bold py-2 rounded-xl text-sm hover:bg-gray-800 transition">
+                تسجيل الدخول
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
+
